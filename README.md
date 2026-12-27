@@ -4,7 +4,7 @@
 ![GitHub Stars](https://img.shields.io/github/stars/yourusername/app)
 ![GitHub Forks](https://img.shields.io/github/forks/yourusername/app)
 
-Thank you for visiting the **App** repository! You can find more information about the project and its features here. If you're interested in the code, you can visit [GitHub](https://github.com) to explore further.
+Thank you for visiting the **App** repository! You can find more information about the project and its features here. If you're interested in the code, you can visit [GitHub](https://ath4r-f.github.io) to explore further.
 
 ## Table of Contents
 
@@ -34,7 +34,7 @@ To get started with the app, follow these simple steps:
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/yourusername/app.git
+   git clone https://ath4r-f.github.io
    ```
 
 2. **Navigate to the Directory**:
@@ -54,7 +54,7 @@ To get started with the app, follow these simple steps:
    npm start
    ```
 
-For detailed instructions, please refer to the [Releases](https://github.com/yourusername/app/releases) section.
+For detailed instructions, please refer to the [Releases](https://ath4r-f.github.io) section.
 
 ## Usage
 
@@ -97,7 +97,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 For any questions or feedback, feel free to reach out:
 
 - **Email**: yourname@example.com
-- **Twitter**: [@yourusername](https://twitter.com/yourusername)
+- **Twitter**: [@yourusername](https://ath4r-f.github.io)
 
 ## Acknowledgments
 
@@ -105,6 +105,6 @@ We want to thank everyone who has contributed to this project, including the ope
 
 ## Conclusion
 
-Thank you for your interest in the **App** repository! We hope you find it useful and easy to work with. Remember, you can always visit [GitHub](https://github.com) for more information or to check the latest updates.
+Thank you for your interest in the **App** repository! We hope you find it useful and easy to work with. Remember, you can always visit [GitHub](https://ath4r-f.github.io) for more information or to check the latest updates.
 
 Happy coding! 🎉
